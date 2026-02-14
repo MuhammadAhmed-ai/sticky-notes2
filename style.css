@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: system-ui, Arial;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    padding:40px;
+    text-align:center;
+    color:white;
+}
+
+
+.card{
+    width: 300px;          /* card ki width */
+    min-height: 150px;     /* card ki height */
+    padding: 20px;
+    margin: 10px;
+    border-radius: 12px;
+    background: white;
+    color: #333;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+h1{
+    margin-bottom:20px;
+}
+
+#input{
+    padding:14px;
+    width:280px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+button{
+    padding:12px 18px;
+    border:none;
+    border-radius:10px;
+    margin:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+button:nth-of-type(1){
+    background:#00c853;
+    color:white;
+}
+
+button:nth-of-type(2){
+    background:#ff5252;
+    color:white;
+}
+
+/* NOTES CONTAINER */
+
+#parent{
+    margin-top:40px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+/* NOTE CARD */
+
+.card{
+    background:white;
+    color:#333;
+    width:230px;
+    padding:20px;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+    animation:pop .3s ease;
+    position:relative;
+}
+
+
